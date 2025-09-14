@@ -1,5 +1,5 @@
 ## Configuration
-When adding a new defeat scenario, you'll need to supply an `AbsoluteDefeat.AuthorConfig.json` file. This file is what allows Absolute Defeat Framework to register your defeat scenario in the game. A [Sample Config](https://github.com/BG3-Community-Library-Team/InspirationFramework/blob/main/InspirationFrameworkConfig.sample.json) is provided in the repo.
+When adding a new defeat scenario, you'll need to supply an `AbsoluteDefeat.AuthorConfig.json` file. This file is what allows Absolute Defeat Framework to register your defeat scenario in the game. A [Sample Config](https://github.com/tripulah/BG3Sample/blob/main/Sample/Mods/Sample/ScriptExtender/AbsoluteDefeat.AuthorConfig.json) can be found in the Sample Project repo.
 
 Your file will look something like this:
 ```json
