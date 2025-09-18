@@ -6,7 +6,6 @@ Your file will look something like this:
 {
     "FileVersion": 1,
     "ModGuid": "Your Mod UUID",
-    "CustomDownedStatusList": ["A list of Status Names that are using DOWNED"],
     "Scenarios": [
         {
             "NameHandle": "String: The translation handle used for localization.",
@@ -22,7 +21,6 @@ Example:
 {
     "FileVersion": 1,
     "ModGuid": "84a166e9-6a68-43a4-82f5-565ec14c349d",
-    "CustomDownedStatusList": [],
     "Scenarios": [
         {
             "NameHandle": "hb1d6933bga7deg41ddg918ag01b9a6ad8e44",
