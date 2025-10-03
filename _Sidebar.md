@@ -6,4 +6,4 @@
 - [Registering Defeat Scenarios](https://github.com/tripulah/BG3AbsoluteDefeat/wiki/Registering-Defeat-Scenarios)
 - [Forcing a Defeat Scenario](https://github.com/tripulah/BG3AbsoluteDefeat/wiki/Forcing-a-Defeat-Scenario)
 - [Mod Events](https://github.com/tripulah/BG3AbsoluteDefeat/wiki/Mod-Events)
-- [Anubis for Scenarios](https://github.com/tripulah/BG3AbsoluteDefeat/wiki/Anubis)
+- [Anubis for Scenarios](https://github.com/tripulah/BG3AbsoluteDefeat/wiki/Anubis-for-Scenarios)
