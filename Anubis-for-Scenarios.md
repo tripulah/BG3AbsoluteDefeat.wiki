@@ -1,0 +1,1 @@
+A way I program npc behaviour during the defeat scenarios is by leveraging "Status Overrides" using the Anubis scripting language (which is basically just Lua). You can find such examples being used in the vanilla game [here](https://bg3.norbyte.dev/search?q=statusOverrides+type%3Aanubis). There might be a better way of doing this though and this is subject to more research.
