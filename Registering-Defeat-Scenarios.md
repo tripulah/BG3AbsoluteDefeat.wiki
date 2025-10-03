@@ -10,7 +10,7 @@ Your file will look something like this:
         {
             "NameHandle": "String: The translation handle used for localization.",
             "Id": "String: Name_UUID of this specific defeat scenario.",
-            "TimeOut": "(Optional) Number: Time in seconds that the defeat scenario lasts for, afterwards it will be automatically ended. By default it is 360 seconds.
+            "TimeOut": "(Optional) Number: Time until the defeat scenario ends, default value is 360s
             "Weight": "Integer: How likely this scenario will play compared to others",
             "Situational": "Bool: Exlcudes the scenario from the random selection pool."
         }
