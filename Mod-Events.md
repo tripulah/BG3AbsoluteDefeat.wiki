@@ -10,6 +10,7 @@ A list of events that can be listened to:
 `DefeatScenarioActionCompleted`| Fired when an AD_ACTION_X status is removed from an object during a defeat scenario. | `scenarioId`: The ID of the scenario <br> `victim`: the status' intended victim <br> `captor`: the status' intended captor <br> `defeatContext`: The defeat context |
 `DefeatScenarioRequestEnd`| Fired when a defeat scenario is requested to end, (via user command or timeout). | `scenarioId`: The ID of the scenario <br> `victim`: the status' intended victim <br> `captor`: the status' intended captor <br> `defeatContext`: The defeat context |
 `DefeatScenarioCompleted`| Fired when a defeat scenario has completed. | `defeatContext`: The defeat context |
+
 An example of this in practice might look like this:
 
 ```lua
